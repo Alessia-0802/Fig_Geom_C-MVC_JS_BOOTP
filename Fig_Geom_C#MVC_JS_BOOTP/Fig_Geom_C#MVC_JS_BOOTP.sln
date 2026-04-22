@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Fig_Geom_C#MVC_JS_BOOTP", "Fig_Geom_C#MVC_JS_BOOTP.csproj", "{F2ACCB41-D094-4C30-89BF-856983C28841}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F2ACCB41-D094-4C30-89BF-856983C28841}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2ACCB41-D094-4C30-89BF-856983C28841}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2ACCB41-D094-4C30-89BF-856983C28841}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2ACCB41-D094-4C30-89BF-856983C28841}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {29A18080-515A-4593-B481-82B109D33D3B}
+	EndGlobalSection
+EndGlobal

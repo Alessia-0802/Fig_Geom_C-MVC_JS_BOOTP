@@ -1,0 +1,60 @@
+﻿@{
+    ViewData["Title"] = "Calcolatore Figure";
+}
+
+<h2>Calcolatore Geometrico</h2>
+
+<form asp-action="Calcola" method="post">
+    <div class="mb-3">
+        <label>Tipo Figura:</label>
+
+        <!-- Determina la figura scelta -->
+        <select name="tipo" id="tipoSelect" class="form-select" onchange="toggleInputs()">
+            <option value="Quadrato">Quadrato (Lato)</option>
+            <option value="Rettangolo">Rettangolo (Base/Altezza)</option>
+            <option value="Cerchio">Cerchio (Raggio)</option>
+            <option value="Pentagono">Pentagono (Lato)</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label id="labelVal1">Valore 1:</label>
+
+        <!-- Primo valore numerico (lato, base o raggio) -->
+        <input type="number" step="0.01" name="val1" class="form-control" required />
+    </div>
+
+    <div id="divVal2" class="mb-3" style="display:none;">
+        <label>Valore 2 (Altezza):</label>
+        <input type="number" step="0.01" name="val2" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Esegui Calcolo</button>
+</form>
+
+@if (ViewBag.Nome != null)
+{
+    <!-- Se la figura è stata calcolata, mostra i risultati -->
+    <div class="alert alert-primary mt-4">
+        <h4>Risultati: @ViewBag.Nome</h4>
+        <p>Perimetro: @ViewBag.Perimetro.ToString("F2")</p>
+        <p>Area: @ViewBag.Area.ToString("F2")</p>
+    </div>
+}
+
+<script>
+    // Funzione che aggiorna i cambi in base alla figura scelta
+    function toggleInputs() {
+        var tipo = document.getElementById("tipoSelect").value;
+        var divVal2 = document.getElementById("divVal2");
+        var label1 = document.getElementById("labelVal1");
+
+        // Se è rettangolo, mostra il secondo input
+        divVal2.style.display = (tipo === "Rettangolo") ? "block" : "none";
+
+        // Cambia l'etichetta in base alla figura
+        if (tipo === "Cerchio") label1.innerText = "Raggio:";
+        else if (tipo === "Rettangolo") label1.innerText = "Base:";
+        else label1.innerText = "Lato:";
+    }
+</script>
